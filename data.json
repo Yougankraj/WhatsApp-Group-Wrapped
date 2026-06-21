@@ -1,0 +1,1014 @@
+{
+  "total_messages_group": 3913,
+  "stats": {
+    "total_messages": {
+      "Aryan": 1804,
+      "Akshit": 488,
+      "Yash": 246,
+      "Shreya": 67,
+      "Dev": 280,
+      "Kavya": 12,
+      "Joshmitha": 362,
+      "Tanvi": 654
+    },
+    "word_count": {
+      "Aryan": 7139,
+      "Akshit": 3196,
+      "Yash": 277,
+      "Shreya": 3246,
+      "Dev": 2076,
+      "Kavya": 32,
+      "Joshmitha": 4339,
+      "Tanvi": 7384
+    },
+    "night_owl": {
+      "Aryan": 246,
+      "Akshit": 278,
+      "Yash": 0,
+      "Shreya": 0,
+      "Dev": 3,
+      "Kavya": 0,
+      "Joshmitha": 15,
+      "Tanvi": 83
+    },
+    "ghost": {
+      "ghosted_counts": {
+        "Aryan": 251,
+        "Akshit": 126,
+        "Yash": 98,
+        "Shreya": 31,
+        "Dev": 23,
+        "Kavya": 5,
+        "Joshmitha": 131,
+        "Tanvi": 167
+      },
+      "msg_counts": {
+        "Aryan": 1804,
+        "Akshit": 488,
+        "Yash": 246,
+        "Shreya": 67,
+        "Dev": 280,
+        "Kavya": 12,
+        "Joshmitha": 362,
+        "Tanvi": 654
+      },
+      "ghost_percentage": {
+        "Aryan": 13.91,
+        "Akshit": 25.82,
+        "Yash": 39.84,
+        "Shreya": 46.27,
+        "Dev": 8.21,
+        "Kavya": 41.67,
+        "Joshmitha": 36.19,
+        "Tanvi": 25.54
+      }
+    },
+    "conversation_starter": {
+      "Aryan": 18,
+      "Akshit": 26,
+      "Yash": 10,
+      "Shreya": 3,
+      "Dev": 5,
+      "Kavya": 0,
+      "Joshmitha": 33,
+      "Tanvi": 14
+    },
+    "most_used_emoji": {
+      "Aryan": [
+        [
+          "🧠",
+          45
+        ],
+        [
+          "⚡",
+          40
+        ],
+        [
+          "😭💀",
+          39
+        ]
+      ],
+      "Akshit": [
+        [
+          "😭",
+          26
+        ],
+        [
+          "⚡",
+          21
+        ],
+        [
+          "🥺",
+          20
+        ]
+      ],
+      "Yash": [
+        [
+          "😂",
+          6
+        ],
+        [
+          "💡",
+          4
+        ],
+        [
+          "👍",
+          3
+        ]
+      ],
+      "Shreya": [
+        [
+          "😭",
+          5
+        ],
+        [
+          "🔥",
+          4
+        ],
+        [
+          "🥲",
+          4
+        ]
+      ],
+      "Dev": [
+        [
+          "👍👍",
+          5
+        ],
+        [
+          "😍",
+          4
+        ],
+        [
+          "🌍",
+          4
+        ]
+      ],
+      "Kavya": [
+        [
+          "💡",
+          1
+        ],
+        [
+          "😭💀",
+          1
+        ],
+        [
+          "😢",
+          1
+        ]
+      ],
+      "Joshmitha": [
+        [
+          "⚡",
+          21
+        ],
+        [
+          "🥀",
+          18
+        ],
+        [
+          "😂",
+          17
+        ]
+      ],
+      "Tanvi": [
+        [
+          "⚡",
+          75
+        ],
+        [
+          "😀",
+          71
+        ],
+        [
+          "🎉",
+          70
+        ]
+      ]
+    },
+    "overall_emojis": [
+      [
+        "😂",
+        388
+      ],
+      [
+        "👍",
+        371
+      ],
+      [
+        "😭",
+        264
+      ],
+      [
+        "⚡",
+        163
+      ],
+      [
+        "🤡",
+        143
+      ],
+      [
+        "😀",
+        138
+      ],
+      [
+        "🧠",
+        134
+      ],
+      [
+        "🎉",
+        131
+      ],
+      [
+        "🔥",
+        130
+      ],
+      [
+        "💡",
+        129
+      ],
+      [
+        "💀",
+        127
+      ],
+      [
+        "🤔",
+        127
+      ],
+      [
+        "🥲",
+        126
+      ],
+      [
+        "🥀",
+        125
+      ],
+      [
+        "🌍",
+        122
+      ],
+      [
+        "🚀",
+        122
+      ],
+      [
+        "😢",
+        120
+      ],
+      [
+        "🥺",
+        119
+      ],
+      [
+        "😎",
+        118
+      ],
+      [
+        "😍",
+        116
+      ],
+      [
+        "🎯",
+        115
+      ],
+      [
+        "📚",
+        115
+      ],
+      [
+        "🤣",
+        112
+      ]
+    ],
+    "busiest_day": [
+      "14/08/24",
+      164
+    ],
+    "longest_silence": {
+      "hours": 47.32,
+      "days": 1.97,
+      "start": "18/10/24 10:22",
+      "end": "20/10/24 09:41"
+    },
+    "avg_response_time": {
+      "Aryan": 10.0,
+      "Akshit": 10.0,
+      "Yash": 10.0,
+      "Shreya": 11.5,
+      "Dev": 11.0,
+      "Kavya": 8.5,
+      "Joshmitha": 12.0,
+      "Tanvi": 10.0
+    },
+    "hype_person": {
+      "Aryan": 14.71,
+      "Akshit": 15.11,
+      "Yash": 13.21,
+      "Shreya": 15.3,
+      "Dev": 14.98,
+      "Kavya": 12.3,
+      "Joshmitha": 18.82,
+      "Tanvi": 14.65
+    },
+    "conversation_killer": {
+      "Aryan": {
+        "kills": 33,
+        "total": 1804,
+        "score": 1.83
+      },
+      "Akshit": {
+        "kills": 26,
+        "total": 488,
+        "score": 5.33
+      },
+      "Yash": {
+        "kills": 6,
+        "total": 246,
+        "score": 2.44
+      },
+      "Shreya": {
+        "kills": 2,
+        "total": 67,
+        "score": 2.99
+      },
+      "Dev": {
+        "kills": 1,
+        "total": 280,
+        "score": 0.36
+      },
+      "Kavya": {
+        "kills": 1,
+        "total": 12,
+        "score": 8.33
+      },
+      "Joshmitha": {
+        "kills": 19,
+        "total": 362,
+        "score": 5.25
+      },
+      "Tanvi": {
+        "kills": 22,
+        "total": 654,
+        "score": 3.36
+      }
+    },
+    "time_of_day": {
+      "Aryan": [
+        27,
+        75,
+        76,
+        68,
+        79,
+        56,
+        52,
+        48,
+        91,
+        113,
+        89,
+        132,
+        126,
+        85,
+        117,
+        67,
+        46,
+        69,
+        86,
+        63,
+        97,
+        33,
+        50,
+        59
+      ],
+      "Akshit": [
+        45,
+        57,
+        100,
+        76,
+        50,
+        15,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        7,
+        7,
+        11,
+        19,
+        50,
+        46
+      ],
+      "Yash": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        25,
+        20,
+        29,
+        29,
+        21,
+        23,
+        23,
+        17,
+        11,
+        9,
+        8,
+        2,
+        8,
+        7,
+        3,
+        0,
+        0
+      ],
+      "Shreya": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        6,
+        3,
+        7,
+        11,
+        9,
+        5,
+        3,
+        8,
+        4,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "Dev": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        18,
+        22,
+        1,
+        32,
+        11,
+        42,
+        38,
+        41,
+        7,
+        30,
+        8,
+        4
+      ],
+      "Kavya": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        2,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Joshmitha": [
+        12,
+        3,
+        0,
+        0,
+        0,
+        16,
+        22,
+        37,
+        29,
+        31,
+        17,
+        18,
+        24,
+        18,
+        6,
+        6,
+        9,
+        11,
+        14,
+        18,
+        32,
+        13,
+        18,
+        8
+      ],
+      "Tanvi": [
+        41,
+        27,
+        15,
+        0,
+        0,
+        13,
+        15,
+        10,
+        29,
+        46,
+        34,
+        34,
+        33,
+        46,
+        21,
+        29,
+        32,
+        41,
+        20,
+        21,
+        32,
+        50,
+        41,
+        24
+      ]
+    }
+  },
+  "derived": {
+    "sorted": {
+      "total_messages": [
+        [
+          "Aryan",
+          1804
+        ],
+        [
+          "Tanvi",
+          654
+        ],
+        [
+          "Akshit",
+          488
+        ],
+        [
+          "Joshmitha",
+          362
+        ],
+        [
+          "Dev",
+          280
+        ],
+        [
+          "Yash",
+          246
+        ],
+        [
+          "Shreya",
+          67
+        ],
+        [
+          "Kavya",
+          12
+        ]
+      ],
+      "word_count": [
+        [
+          "Tanvi",
+          7384
+        ],
+        [
+          "Aryan",
+          7139
+        ],
+        [
+          "Joshmitha",
+          4339
+        ],
+        [
+          "Shreya",
+          3246
+        ],
+        [
+          "Akshit",
+          3196
+        ],
+        [
+          "Dev",
+          2076
+        ],
+        [
+          "Yash",
+          277
+        ],
+        [
+          "Kavya",
+          32
+        ]
+      ],
+      "night_owl": [
+        [
+          "Akshit",
+          278
+        ],
+        [
+          "Aryan",
+          246
+        ],
+        [
+          "Tanvi",
+          83
+        ],
+        [
+          "Joshmitha",
+          15
+        ],
+        [
+          "Dev",
+          3
+        ],
+        [
+          "Yash",
+          0
+        ],
+        [
+          "Shreya",
+          0
+        ],
+        [
+          "Kavya",
+          0
+        ]
+      ],
+      "ghost_percentage": [
+        [
+          "Shreya",
+          46.27
+        ],
+        [
+          "Kavya",
+          41.67
+        ],
+        [
+          "Yash",
+          39.84
+        ],
+        [
+          "Joshmitha",
+          36.19
+        ],
+        [
+          "Akshit",
+          25.82
+        ],
+        [
+          "Tanvi",
+          25.54
+        ],
+        [
+          "Aryan",
+          13.91
+        ],
+        [
+          "Dev",
+          8.21
+        ]
+      ],
+      "conversation_starter": [
+        [
+          "Joshmitha",
+          33
+        ],
+        [
+          "Akshit",
+          26
+        ],
+        [
+          "Aryan",
+          18
+        ],
+        [
+          "Tanvi",
+          14
+        ],
+        [
+          "Yash",
+          10
+        ],
+        [
+          "Dev",
+          5
+        ],
+        [
+          "Shreya",
+          3
+        ],
+        [
+          "Kavya",
+          0
+        ]
+      ],
+      "hype_person": [
+        [
+          "Kavya",
+          12.3
+        ],
+        [
+          "Yash",
+          13.21
+        ],
+        [
+          "Tanvi",
+          14.65
+        ],
+        [
+          "Aryan",
+          14.71
+        ],
+        [
+          "Dev",
+          14.98
+        ],
+        [
+          "Akshit",
+          15.11
+        ],
+        [
+          "Shreya",
+          15.3
+        ],
+        [
+          "Joshmitha",
+          18.82
+        ]
+      ],
+      "conversation_killer": [
+        [
+          "Kavya",
+          {
+            "kills": 1,
+            "total": 12,
+            "score": 8.33
+          }
+        ],
+        [
+          "Akshit",
+          {
+            "kills": 26,
+            "total": 488,
+            "score": 5.33
+          }
+        ],
+        [
+          "Joshmitha",
+          {
+            "kills": 19,
+            "total": 362,
+            "score": 5.25
+          }
+        ],
+        [
+          "Tanvi",
+          {
+            "kills": 22,
+            "total": 654,
+            "score": 3.36
+          }
+        ],
+        [
+          "Shreya",
+          {
+            "kills": 2,
+            "total": 67,
+            "score": 2.99
+          }
+        ],
+        [
+          "Yash",
+          {
+            "kills": 6,
+            "total": 246,
+            "score": 2.44
+          }
+        ],
+        [
+          "Aryan",
+          {
+            "kills": 33,
+            "total": 1804,
+            "score": 1.83
+          }
+        ],
+        [
+          "Dev",
+          {
+            "kills": 1,
+            "total": 280,
+            "score": 0.36
+          }
+        ]
+      ]
+    },
+    "pct": {
+      "total_messages": {
+        "Aryan": 100.0,
+        "Akshit": 27.1,
+        "Yash": 13.6,
+        "Shreya": 3.7,
+        "Dev": 15.5,
+        "Kavya": 0.7,
+        "Joshmitha": 20.1,
+        "Tanvi": 36.3
+      },
+      "word_count": {
+        "Aryan": 96.7,
+        "Akshit": 43.3,
+        "Yash": 3.8,
+        "Shreya": 44.0,
+        "Dev": 28.1,
+        "Kavya": 0.4,
+        "Joshmitha": 58.8,
+        "Tanvi": 100.0
+      },
+      "night_owl": {
+        "Aryan": 88.5,
+        "Akshit": 100.0,
+        "Yash": 0.0,
+        "Shreya": 0.0,
+        "Dev": 1.1,
+        "Kavya": 0.0,
+        "Joshmitha": 5.4,
+        "Tanvi": 29.9
+      },
+      "ghost_percentage": {
+        "Aryan": 30.1,
+        "Akshit": 55.8,
+        "Yash": 86.1,
+        "Shreya": 100.0,
+        "Dev": 17.7,
+        "Kavya": 90.1,
+        "Joshmitha": 78.2,
+        "Tanvi": 55.2
+      },
+      "conversation_starter": {
+        "Aryan": 54.5,
+        "Akshit": 78.8,
+        "Yash": 30.3,
+        "Shreya": 9.1,
+        "Dev": 15.2,
+        "Kavya": 0.0,
+        "Joshmitha": 100.0,
+        "Tanvi": 42.4
+      },
+      "hype_person": {
+        "Aryan": 78.2,
+        "Akshit": 80.3,
+        "Yash": 70.2,
+        "Shreya": 81.3,
+        "Dev": 79.6,
+        "Kavya": 65.4,
+        "Joshmitha": 100.0,
+        "Tanvi": 77.8
+      }
+    },
+    "words_per_message": {
+      "Aryan": 4.0,
+      "Akshit": 6.5,
+      "Yash": 1.1,
+      "Shreya": 48.4,
+      "Dev": 7.4,
+      "Kavya": 2.7,
+      "Joshmitha": 12.0,
+      "Tanvi": 11.3
+    },
+    "active_member_threshold": 541,
+    "personality": {
+      "Aryan": [
+        {
+          "label": "The Chatterbox",
+          "emoji": "💬"
+        }
+      ],
+      "Akshit": [
+        {
+          "label": "The Night Owl",
+          "emoji": "🦉"
+        }
+      ],
+      "Yash": [
+        {
+          "label": "The Dry Texter",
+          "emoji": "🪨"
+        }
+      ],
+      "Shreya": [
+        {
+          "label": "The Essay Writer",
+          "emoji": "📝"
+        }
+      ],
+      "Dev": [
+        {
+          "label": "The Ghoster",
+          "emoji": "👻"
+        }
+      ],
+      "Kavya": [
+        {
+          "label": "The Lurker",
+          "emoji": "👁️"
+        },
+        {
+          "label": "The Killer",
+          "emoji": "💀"
+        }
+      ],
+      "Joshmitha": [
+        {
+          "label": "The Conversation Starter",
+          "emoji": "🚀"
+        }
+      ],
+      "Tanvi": [
+        {
+          "label": "Emoji Queen",
+          "emoji": "👑"
+        },
+        {
+          "label": "The Hype Person",
+          "emoji": "⚡"
+        }
+      ]
+    },
+    "ranks": {
+      "total_messages": {
+        "Aryan": 1,
+        "Tanvi": 2,
+        "Akshit": 3,
+        "Joshmitha": 4,
+        "Dev": 5,
+        "Yash": 6,
+        "Shreya": 7,
+        "Kavya": 8
+      },
+      "word_count": {
+        "Tanvi": 1,
+        "Aryan": 2,
+        "Joshmitha": 3,
+        "Shreya": 4,
+        "Akshit": 5,
+        "Dev": 6,
+        "Yash": 7,
+        "Kavya": 8
+      }
+    },
+    "response_normalized": {
+      "Aryan": 0.4274,
+      "Akshit": 0.4274,
+      "Yash": 0.4274,
+      "Shreya": 0.8547,
+      "Dev": 0.7123,
+      "Kavya": 0.0,
+      "Joshmitha": 0.9972,
+      "Tanvi": 0.4274
+    },
+    "response_bubble_size": {
+      "Aryan": 87,
+      "Akshit": 87,
+      "Yash": 87,
+      "Shreya": 106,
+      "Dev": 99,
+      "Kavya": 68,
+      "Joshmitha": 112,
+      "Tanvi": 87
+    }
+  }
+}
